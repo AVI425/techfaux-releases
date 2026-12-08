@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "applicationId": "techfaux-streaming-panel",
+  "applicationName": "TechFAUX Streaming Panel — Self-Hosted Edition",
+  "version": "1.0.3",
+  "releaseChannel": "stable",
+  "releasedAt": "2026-12-08T06:46:59.003Z",
+  "gitCommitSha": "f67a5b9d320937cab4dc2b83414d5fb50ab45a26",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "images": {
+    "api": {
+      "repository": "ghcr.io/avi425/techfaux-api",
+      "tag": "1.0.3",
+      "digest": "sha256:6be82a2486193f7c233d1a91b9c34ada6369c35081c9fb2076290e316a5bb552",
+      "ref": "ghcr.io/avi425/techfaux-api:1.0.3@sha256:6be82a2486193f7c233d1a91b9c34ada6369c35081c9fb2076290e316a5bb552"
+    },
+    "web": {
+      "repository": "ghcr.io/avi425/techfaux-web",
+      "tag": "1.0.3",
+      "digest": "sha256:8ff0c49e3f2987eb562c1f665918aba512214a1ca006015688cd5b78a3a2c910",
+      "ref": "ghcr.io/avi425/techfaux-web:1.0.3@sha256:8ff0c49e3f2987eb562c1f665918aba512214a1ca006015688cd5b78a3a2c910"
+    },
+    "proxy": {
+      "repository": "ghcr.io/avi425/techfaux-proxy",
+      "tag": "1.0.3",
+      "digest": "sha256:660a560b58cb1d1ec05dd8d51cb7c7bfeff8d7632db3de66c5bc96ed7c46356d",
+      "ref": "ghcr.io/avi425/techfaux-proxy:1.0.3@sha256:660a560b58cb1d1ec05dd8d51cb7c7bfeff8d7632db3de66c5bc96ed7c46356d"
+    }
+  },
+  "dependencies": {
+    "redis": "redis:7.4-alpine",
+    "cloudflared": "cloudflare/cloudflared:2026.12.0"
+  },
+  "minimumSupportedVersion": "1.0.0",
+  "database": {
+    "migrationCount": 5,
+    "latestMigration": "20261208010000_discord_notifications_v1",
+    "migrations": [
+      "20261206141222_init",
+      "20261206141300_tenant_rls",
+      "20261207163000_commands_module_v1",
+      "20261207173000_obs_integration_v1",
+      "20261208010000_discord_notifications_v1"
+    ],
+    "requiresManualBackupBeforeUpgrade": true,
+    "rollbackSafeFromPreviousMinor": true
+  },
+  "artifacts": [
+    {
+      "path": "compose.release.yaml",
+      "sourcePath": "compose.release.yaml",
+      "sha256": "810b79f33f440c288c1c7f52a5847c7357fe80f349b1fc3f2826dc1807b7b99d"
+    },
+    {
+      "path": "env.production.example",
+      "sourcePath": ".env.production.example",
+      "sha256": "fcf8f6a26e332c92dd8a9d007954a82634ba3e7c09427a1293fe72640473ca67"
+    },
+    {
+      "path": "nginx.conf",
+      "sourcePath": "docker/nginx/nginx.conf",
+      "sha256": "3337e27c3edc0ccb9cbe93fc49f24b05a9ccab629b39a0983a64f737185b2c2f"
+    }
+  ],
+  "releaseNotesUrl": "https://github.com/AVI425/streaming-control-panel/releases/tag/v1.0.3"
+}

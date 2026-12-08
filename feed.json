@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "applicationId": "techfaux-streaming-panel",
+  "applicationName": "TechFAUX Streaming Panel — Self-Hosted Edition",
+  "channel": "stable",
+  "latestVersion": "1.0.3",
+  "minimumUpdaterVersion": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.3",
+      "releaseChannel": "stable",
+      "releasedAt": "2026-12-08T06:46:59.003Z",
+      "releaseNotes": "TechFAUX Streaming Panel v1.0.3",
+      "architectures": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "minimumSupportedVersion": "1.0.0",
+      "minimumUpdaterVersion": "1.0.0",
+      "images": {
+        "api": {
+          "repository": "ghcr.io/avi425/techfaux-api",
+          "tag": "1.0.3",
+          "digest": "sha256:6be82a2486193f7c233d1a91b9c34ada6369c35081c9fb2076290e316a5bb552",
+          "ref": "ghcr.io/avi425/techfaux-api:1.0.3@sha256:6be82a2486193f7c233d1a91b9c34ada6369c35081c9fb2076290e316a5bb552"
+        },
+        "web": {
+          "repository": "ghcr.io/avi425/techfaux-web",
+          "tag": "1.0.3",
+          "digest": "sha256:8ff0c49e3f2987eb562c1f665918aba512214a1ca006015688cd5b78a3a2c910",
+          "ref": "ghcr.io/avi425/techfaux-web:1.0.3@sha256:8ff0c49e3f2987eb562c1f665918aba512214a1ca006015688cd5b78a3a2c910"
+        },
+        "proxy": {
+          "repository": "ghcr.io/avi425/techfaux-proxy",
+          "tag": "1.0.3",
+          "digest": "sha256:660a560b58cb1d1ec05dd8d51cb7c7bfeff8d7632db3de66c5bc96ed7c46356d",
+          "ref": "ghcr.io/avi425/techfaux-proxy:1.0.3@sha256:660a560b58cb1d1ec05dd8d51cb7c7bfeff8d7632db3de66c5bc96ed7c46356d"
+        }
+      },
+      "assets": [
+        {
+          "name": "compose.release.yaml",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/compose.release.yaml",
+          "sha256": "810b79f33f440c288c1c7f52a5847c7357fe80f349b1fc3f2826dc1807b7b99d"
+        },
+        {
+          "name": "env.production.example",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/env.production.example",
+          "sha256": "fcf8f6a26e332c92dd8a9d007954a82634ba3e7c09427a1293fe72640473ca67"
+        },
+        {
+          "name": "nginx.conf",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/nginx.conf",
+          "sha256": "3337e27c3edc0ccb9cbe93fc49f24b05a9ccab629b39a0983a64f737185b2c2f"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/release-manifest.json",
+          "sha256": "02bf7975b97709449922d7f8dd710e9476c217b0d6fee630497185a164098079"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/SHA256SUMS.txt",
+          "sha256": "a4c1d4d3b8e72f2bf447a237b66f3b62029354077ca00f3afefef85a4666e353"
+        },
+        {
+          "name": "techfaux-api-1.0.3.spdx.json",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/techfaux-api-1.0.3.spdx.json",
+          "sha256": "ef80244160d99c32f0e6c9eb33c20709b154ee914f05d1e20c9468e1ee47f671"
+        },
+        {
+          "name": "techfaux-web-1.0.3.spdx.json",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/techfaux-web-1.0.3.spdx.json",
+          "sha256": "2151d348151f98b52923daf9fc74b50094c7c798048c9fe62616cc76ab9d60b7"
+        },
+        {
+          "name": "techfaux-proxy-1.0.3.spdx.json",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/releases/1.0.3/techfaux-proxy-1.0.3.spdx.json",
+          "sha256": "cc926bd499889228fb94a5a491189afe9172450d6d173a6148c182b4f1218120"
+        }
+      ],
+      "updaterAssets": [
+        {
+          "name": "techfaux-updater-darwin-arm64",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-darwin-arm64",
+          "sha256": "7d3ba35744c349897b9ad9acfd61226c643ce3afbd1b8f44c362907010ca9938",
+          "size": 6558706
+        },
+        {
+          "name": "techfaux-updater-darwin-amd64",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-darwin-amd64",
+          "sha256": "e849834939e41245923b6b2d35445dae7e2d44eb3177c3155ca6e7abfb236f54",
+          "size": 6962656
+        },
+        {
+          "name": "techfaux-updater-windows-amd64.exe",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-windows-amd64.exe",
+          "sha256": "f492e7036755fd29c1d7567c9fff6ccbfc046cef6483b97fb8431c21374190a4",
+          "size": 6995968
+        },
+        {
+          "name": "techfaux-updater-linux-amd64",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-linux-amd64",
+          "sha256": "65b0d7d58be467ce9c33d11f561e8eb3822cb1b53b4bb9da7b55a8cb2d858503",
+          "size": 6820024
+        },
+        {
+          "name": "techfaux-updater-linux-arm64",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-linux-arm64",
+          "sha256": "9d646498e95e2097965019c45134939c31dd183af890717744fcaacf4d0b9ef2",
+          "size": 6422712
+        },
+        {
+          "name": "techfaux-updater-windows-amd64.zip",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-windows-amd64.zip",
+          "sha256": "999a98191339397e8921117b297c77580362247917a3c22f6eac22fa0b9614d1",
+          "size": 2914270
+        },
+        {
+          "name": "techfaux-updater-macos.tar.gz",
+          "url": "https://raw.githubusercontent.com/AVI425/techfaux-releases/main/updater/1.0.3/techfaux-updater-macos.tar.gz",
+          "sha256": "2da4bafa679f0a5f004bc6d597a8b75ef4bd463ea6753e35d3aa81fd7b92ac08",
+          "size": 5597575
+        }
+      ],
+      "database": {
+        "migrationCount": 5,
+        "latestMigration": "20261208010000_discord_notifications_v1",
+        "migrations": [
+          "20261206141222_init",
+          "20261206141300_tenant_rls",
+          "20261207163000_commands_module_v1",
+          "20261207173000_obs_integration_v1",
+          "20261208010000_discord_notifications_v1"
+        ],
+        "requiresManualBackupBeforeUpgrade": true,
+        "rollbackSafeFromPreviousMinor": true
+      },
+      "releaseNotesUrl": "https://github.com/AVI425/streaming-control-panel/releases/tag/v1.0.3"
+    }
+  ]
+}
